@@ -188,6 +188,7 @@
     <Content Include="apps\asmx\Coll_TrxTaskboard.asmx" />
     <Content Include="apps\asmx\Coll_TrxTransaksi.asmx" />
     <Content Include="apps\asmx\Coll_TrxUpload.asmx" />
+    <Content Include="apps\asmx\Crm_Trm_FulfillmentLocation.asmx" />
     <Content Include="apps\asmx\Dashboard_L1.asmx" />
     <Content Include="apps\asmx\Dashboard_Ticketing.asmx" />
     <Content Include="apps\asmx\MailSystemService.asmx" />
@@ -293,6 +294,8 @@
     <Content Include="apps\Coll_TrxTaskboard.aspx" />
     <Content Include="apps\Coll_TrxTransaksi.aspx" />
     <Content Include="apps\Coll_TrxUpload.aspx" />
+    <Content Include="apps\Crm_Trm_FulfillmentLocation.aspx" />
+    <Content Include="apps\Crm_Trm_Store.aspx" />
     <Content Include="apps\css\bootstrap_extend.css" />
     <Content Include="apps\css\color_theme.css" />
     <Content Include="apps\css\icons\cryptocoins-master\cryptocoins-colors.css" />
@@ -1829,6 +1832,8 @@
     <Content Include="apps\js\Coll_TrxTaskboard.js" />
     <Content Include="apps\js\Coll_TrxTransaksi.js" />
     <Content Include="apps\js\Coll_TrxUpload.js" />
+    <Content Include="apps\js\Crm_Trm_FulfillmentLocation.js" />
+    <Content Include="apps\js\Crm_Trm_Store.js" />
     <Content Include="apps\js\Dashboard_Agent.js" />
     <Content Include="apps\js\Dashboard_L1.js" />
     <Content Include="apps\js\Dashboard_Ticketing.js" />
@@ -24021,6 +24026,10 @@
       <DependentUpon>Coll_TrxUpload.asmx</DependentUpon>
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="apps\asmx\Crm_Trm_FulfillmentLocation.asmx.vb">
+      <DependentUpon>Crm_Trm_FulfillmentLocation.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="apps\asmx\Dashboard_L1.asmx.vb">
       <DependentUpon>Dashboard_L1.asmx</DependentUpon>
       <SubType>Component</SubType>
@@ -24421,6 +24430,20 @@
     <Compile Include="apps\Coll_TrxUpload.aspx.vb">
       <DependentUpon>Coll_TrxUpload.aspx</DependentUpon>
       <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="apps\Crm_Trm_FulfillmentLocation.aspx.designer.vb">
+      <DependentUpon>Crm_Trm_FulfillmentLocation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="apps\Crm_Trm_FulfillmentLocation.aspx.vb">
+      <DependentUpon>Crm_Trm_FulfillmentLocation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="apps\Crm_Trm_Store.aspx.designer.vb">
+      <DependentUpon>Crm_Trm_Store.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="apps\Crm_Trm_Store.aspx.vb">
+      <DependentUpon>Crm_Trm_Store.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="apps\CVG_Repot_DigitalChannel.aspx.designer.vb">
       <DependentUpon>CVG_Repot_DigitalChannel.aspx</DependentUpon>

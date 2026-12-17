@@ -2159,6 +2159,24 @@ Auto-generated field.
 To modify move field declaration from designer file to code-behind file.
 </remarks>
 </member>
+<member name="F:ICC.Crm_Trm_FulfillmentLocation1._TrxID">
+<summary>
+TrxID control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
+<member name="F:ICC.Crm_Trm_Store._TrxID">
+<summary>
+TrxID control.
+</summary>
+<remarks>
+Auto-generated field.
+To modify move field declaration from designer file to code-behind file.
+</remarks>
+</member>
 <member name="F:ICC.CVG_Repot_DigitalChannel._dt_strdate">
 <summary>
 dt_strdate control.
