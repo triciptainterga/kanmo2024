@@ -18901,6 +18901,7 @@
     <Content Include="auth_auto.aspx" />
     <Content Include="auth_local.aspx" />
     <Content Include="auth_login.aspx" />
+    <Content Include="CaptchaHandler.ashx" />
     <Content Include="auth_login_1.aspx" />
     <Content Include="bin\ICC.dll" />
     <Content Include="bin\ICC.pdb" />
@@ -25607,6 +25608,9 @@
     <Compile Include="auth_login.aspx.vb">
       <DependentUpon>auth_login.aspx</DependentUpon>
       <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="CaptchaHandler.ashx.vb">
+      <DependentUpon>CaptchaHandler.ashx</DependentUpon>
     </Compile>
     <Compile Include="auth_login_1.aspx.designer.vb">
       <DependentUpon>auth_login_1.aspx</DependentUpon>

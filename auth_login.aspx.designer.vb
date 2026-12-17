@@ -57,4 +57,22 @@ Partial Public Class auth_login
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents Login_NotifErr As Global.System.Web.UI.HtmlControls.HtmlGenericControl
+    
+    '''<summary>
+    '''Login_Captcha control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Login_Captcha As Global.System.Web.UI.HtmlControls.HtmlInputText
+    
+    '''<summary>
+    '''Login_NotifErrMsg control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Login_NotifErrMsg As Global.System.Web.UI.HtmlControls.HtmlGenericControl
 End Class

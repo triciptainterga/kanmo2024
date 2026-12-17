@@ -35,7 +35,42 @@ Public Class auth_login
     Dim strLogTime As String = DateTime.Now.ToString("yyyy")
     Dim _ClassAux As New TrmAux
     Dim VariabelCookiesUsername As New HttpCookie("CookiesUserName")
+    Private Function ValidateCaptcha() As Boolean
+        Dim expectedCode As String = TryCast(Session("CaptchaCode"), String)
+        Dim createdAtObj As Object = Session("CaptchaCreatedAt")
+
+        ' Single-use: invalidate immediately to prevent replay attacks
+        Session.Remove("CaptchaCode")
+        Session.Remove("CaptchaCreatedAt")
+
+        Dim userInput As String = If(Login_Captcha.Value, String.Empty).Trim()
+        Login_Captcha.Value = String.Empty
+
+        If String.IsNullOrEmpty(expectedCode) OrElse createdAtObj Is Nothing Then
+            Return False
+        End If
+
+        Dim createdAt As DateTime
+        If Not TypeOf createdAtObj Is DateTime Then
+            Return False
+        End If
+        createdAt = DirectCast(createdAtObj, DateTime)
+
+        If DateTime.UtcNow.Subtract(createdAt).TotalMinutes > 5 Then
+            Return False
+        End If
+
+        Return String.Equals(userInput, expectedCode, StringComparison.OrdinalIgnoreCase)
+    End Function
     Private Sub Login_ButtonSubmit_ServerClick(sender As Object, e As EventArgs) Handles Login_ButtonSubmit.ServerClick
+        If Not ValidateCaptcha() Then
+            Login_NotifErrMsg.InnerText = "Invalid or expired security code. Please try again."
+            Login_NotifErr.Visible = True
+            Exit Sub
+        End If
+        Login_NotifErrMsg.InnerText = "Your username or password is incorrect, Try again"
+        Login_NotifErr.Visible = False
+
         'If Request.QueryString("email") <> "" Then
         '    AccessLogin3CX(Request.QueryString("email"))
         'Else
